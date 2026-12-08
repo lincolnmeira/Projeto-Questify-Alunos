@@ -134,8 +134,8 @@ export function apiGet(path) {
   return apiRequest(path);
 }
 
-export function apiPost(path, payload, { authenticated = true } = {}) {
-  return apiRequest(path, { method: 'POST', payload, authenticated });
+export function apiPost(path, payload, { authenticated = true, headers = {} } = {}) {
+  return apiRequest(path, { method: 'POST', payload, authenticated, headers });
 }
 
 export function apiPatch(path, payload, { authenticated = true } = {}) {
